@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-slate-800 antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-navy font-sans;
+  }
+}
+
+@layer components {
+  .container-content {
+    @apply mx-auto max-w-content px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-20;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded bg-steel px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-steel-700 focus:outline-none focus:ring-2 focus:ring-steel-500 focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded border border-navy-600 px-5 py-2.5 text-sm font-medium text-navy transition-colors hover:bg-navy-50 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded border border-slate-300 px-5 py-2.5 text-sm font-medium text-slate-700 transition-colors hover:border-steel hover:text-steel;
+  }
+
+  .card {
+    @apply rounded border border-slate-200 bg-white p-6 transition-shadow hover:shadow-md;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  .badge-steel {
+    @apply badge bg-steel-50 text-steel-700;
+  }
+
+  .badge-navy {
+    @apply badge bg-navy-50 text-navy-700;
+  }
+
+  .prose-consulting {
+    @apply max-w-prose text-slate-600 leading-relaxed;
+  }
+
+  .metric-value {
+    @apply text-2xl font-semibold text-navy md:text-3xl;
+  }
+
+  .section-title {
+    @apply text-2xl font-semibold text-navy md:text-3xl;
+  }
+
+  .section-subtitle {
+    @apply mt-3 max-w-2xl text-slate-600;
+  }
+}
