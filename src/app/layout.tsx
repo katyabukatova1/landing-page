@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Sans, IBM_Plex_Serif } from "next/font/google";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
+import { AppChrome } from "@/components/AppChrome";
 import { organizationSchema, JsonLd } from "@/lib/schema";
 import "./globals.css";
 
@@ -24,13 +23,6 @@ export const metadata: Metadata = {
   },
   description:
     "Enterprise AI engineering for workflow automation. AI agents for insurance, healthcare, finance, distribution, retail, logistics, and education.",
-  keywords: [
-    "AI agents",
-    "enterprise AI solutions",
-    "AI agents for insurance",
-    "healthcare AI automation",
-    "AI engineering",
-  ],
 };
 
 export default function RootLayout({
@@ -43,10 +35,8 @@ export default function RootLayout({
       <head>
         <JsonLd data={organizationSchema()} />
       </head>
-      <body className="font-sans">
-        <Header />
-        <main>{children}</main>
-        <Footer />
+      <body className="font-sans antialiased">
+        <AppChrome>{children}</AppChrome>
       </body>
     </html>
   );

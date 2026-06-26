@@ -37,6 +37,9 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
+          <Link href="/belitsoft" className="text-sm text-slate-500 hover:text-navy">
+            Belitsoft design
+          </Link>
           <Link href="/contact" className="btn-secondary text-sm">
             Talk to a Consultant
           </Link>

@@ -67,6 +67,7 @@ export function Footer() {
             &copy; {new Date().getFullYear()} Meridian AI Engineering. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm text-slate-500">
+            <Link href="/belitsoft" className="hover:text-white">Belitsoft design →</Link>
             <Link href="/contact" className="hover:text-white">Privacy Policy</Link>
             <Link href="/contact" className="hover:text-white">Terms of Service</Link>
           </div>
