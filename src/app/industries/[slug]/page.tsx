@@ -72,11 +72,18 @@ export default function IndustryPage({
       <section className="section-padding bg-slate-50">
         <div className="container-content">
           <h2 className="section-title">AI Agents for {industry.name}</h2>
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {industryAgents.map((agent) => (
-              <AgentCard key={agent.id} agent={agent} />
-            ))}
-          </div>
+          {industryAgents.length > 0 ? (
+            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {industryAgents.map((agent) => (
+                <AgentCard key={agent.id} agent={agent} />
+              ))}
+            </div>
+          ) : (
+            <p className="mt-6 text-sm text-slate-600">
+              Agent catalog for this industry is being expanded. Contact us to
+              discuss relevant use cases.
+            </p>
+          )}
         </div>
       </section>
 

@@ -10,14 +10,14 @@ const requestTypes: Record<string, { title: string; subtitle: string }> = {
       "30-minute walkthrough of a relevant AI agent architecture for your industry.",
   },
   consultation: {
-    title: "Talk to an AI Consultant",
+    title: "Talk to a Consultant",
     subtitle:
-      "Discuss your use case with a senior AI architect. No sales pitch.",
+      "Discuss your use case with a senior engineer. No sales pitch.",
   },
   assessment: {
-    title: "Request AI Assessment",
+    title: "Request Consultation",
     subtitle:
-      "2-week discovery sprint: workflow mapping, data audit, feasibility report.",
+      "Structured discovery: workflow mapping, data review, and feasibility report.",
   },
   default: {
     title: "Contact Us",

@@ -3,31 +3,31 @@ import Link from "next/link";
 import { CTABlock } from "@/components/Trust";
 
 export const metadata: Metadata = {
-  title: "About Meridian AI Engineering",
+  title: "About Belitsoft",
   description:
-    "Enterprise AI engineering company since 2018. 120 engineers, 40+ production AI agents, 6 industries. Our methodology, team, and security approach.",
+    "Belitsoft is an international software development company with offices in the USA and Europe. AI automation, custom development, cloud engineering, and staff augmentation since 2004.",
 };
 
-const team = [
+const services = [
   {
-    name: "Elena Vasquez",
-    role: "Principal AI Architect",
-    focus: "Multi-agent orchestration, insurance & healthcare",
+    title: "AI Automation & Agents",
+    desc: "Mapping manual workflows, building pilot agents with human-in-the-loop controls, and scaling production systems integrated with your business tools.",
   },
   {
-    name: "Marcus Chen",
-    role: "ML Engineering Lead",
-    focus: "RAG systems, real-time inference, MLOps",
+    title: "Custom Development",
+    desc: "Enterprise web and mobile applications for financial services, insurance, healthcare, manufacturing, and digital startups.",
   },
   {
-    name: "Dr. Sarah Kim",
-    role: "Healthcare AI Practice Lead",
-    focus: "HIPAA-compliant clinical AI, EHR integration",
+    title: "Cloud Development",
+    desc: "Cloud-native architecture, migration to AWS, Azure, and Google Cloud, and re-architecture for scalability and 99.9% uptime targets.",
   },
   {
-    name: "James Okonkwo",
-    role: "VP Engineering",
-    focus: "Enterprise integration, workflow engines, security",
+    title: "Software Testing",
+    desc: "Independent QA, regression and performance testing, cybersecurity testing, and on-demand outsourced QA teams.",
+  },
+  {
+    title: "Staff Augmentation",
+    desc: "Senior software engineers integrated into your team — full-time or part-time, with flexible scaling and no long-term commitment.",
   },
 ];
 
@@ -37,53 +37,50 @@ export default function AboutPage() {
       <section className="bg-navy py-16">
         <div className="container-content">
           <h1 className="font-serif text-3xl font-semibold text-white md:text-4xl">
-            About Meridian AI Engineering
+            About Belitsoft
           </h1>
-          <p className="mt-4 max-w-2xl text-slate-300">
-            We are an AI engineering company — not a consultancy that hands you
-            a strategy deck, and not a product vendor selling a platform.
-            We build production AI agents that run in your environment.
+          <p className="mt-4 max-w-3xl text-slate-300">
+            International software development company with offices in the USA and
+            Europe. We build custom software, cloud platforms, and AI automation
+            systems for enterprise clients in fintech, healthtech, insurance,
+            logistics, and education.
           </p>
         </div>
       </section>
 
       <section className="section-padding">
         <div className="container-content max-w-prose">
-          <h2 className="text-lg font-semibold text-navy">What we do</h2>
+          <h2 className="text-lg font-semibold text-navy">Company overview</h2>
           <p className="mt-3 prose-consulting">
-            Founded in 2018, Meridian started as an ML engineering team helping
-            financial services companies move models from Jupyter notebooks to
-            production. As LLMs and agent architectures matured, we shifted focus
-            to building task-specific AI agents — systems that ingest documents,
-            reason over enterprise data, and trigger actions in downstream systems.
+            Belitsoft was founded in 2004. For over 20 years, the company has
+            focused on building and managing software engineering teams for
+            enterprise clients — from full-cycle product development to targeted
+            staff augmentation.
           </p>
           <p className="mt-4 prose-consulting">
-            Today we have 120 engineers across New York, London, and Warsaw.
-            We have deployed 40+ production AI agents across six industries.
-            Our average client engagement lasts 18 months — not because projects
-            take that long, but because successful pilots expand into additional
-            workflows.
+            Belitsoft hires technically mature engineers with experience in
+            commercial software products. For B2B clients, the team delivers
+            custom, well-architected, secure, and scalable solutions across
+            financial services, insurance, healthcare, manufacturing, logistics,
+            and education.
+          </p>
+          <p className="mt-4 prose-consulting">
+            Clients in fintech, healthtech, and enterprise SaaS work with
+            Belitsoft on multi-year engagements. The company provides both
+            end-to-end project delivery and senior engineering talent to
+            supplement in-house teams.
           </p>
         </div>
       </section>
 
       <section className="section-padding bg-slate-50">
         <div className="container-content">
-          <h2 className="section-title">Leadership team</h2>
-          <p className="section-subtitle">
-            Senior practitioners who still write code and review architecture decisions.
-          </p>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {team.map((member) => (
-              <div key={member.name} className="card">
-                <div className="h-12 w-12 rounded-full bg-steel-100 flex items-center justify-center text-steel font-semibold">
-                  {member.name.split(" ").map((n) => n[0]).join("")}
-                </div>
-                <h3 className="mt-4 text-base font-semibold text-navy">
-                  {member.name}
-                </h3>
-                <p className="text-sm text-steel">{member.role}</p>
-                <p className="mt-2 text-sm text-slate-600">{member.focus}</p>
+          <h2 className="section-title">Services</h2>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {services.map((s) => (
+              <div key={s.title} className="card">
+                <h3 className="text-base font-semibold text-navy">{s.title}</h3>
+                <p className="mt-2 text-sm text-slate-600">{s.desc}</p>
               </div>
             ))}
           </div>
@@ -92,20 +89,45 @@ export default function AboutPage() {
 
       <section className="section-padding">
         <div className="container-content">
+          <h2 className="text-lg font-semibold text-navy">AI automation approach</h2>
+          <p className="mt-3 max-w-prose text-sm leading-relaxed text-slate-600">
+            Belitsoft&apos;s AI automation practice starts by mapping how manual work
+            happens in your organization, then testing a pilot agent against real
+            data to confirm it integrates with your existing systems and produces
+            reliable outputs. Successful pilots scale with continuous monitoring
+            and human oversight at defined decision points.
+          </p>
+          <ul className="mt-6 max-w-prose space-y-3">
+            {[
+              "Custom agent engineering and multi-agent orchestration",
+              "LLM integration, RAG pipelines, and domain-specific prompt design",
+              "Integration with ERP, CRM, EHR, WMS, and TMS via APIs",
+              "Human-in-the-loop gates and audit trails for regulated environments",
+              "Phased rollout: discovery → prototype → pilot → scale",
+            ].map((item) => (
+              <li key={item} className="flex gap-2 text-sm text-slate-600">
+                <span className="text-steel">→</span>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section-padding bg-slate-50">
+        <div className="container-content">
           <div className="grid gap-10 md:grid-cols-2">
             <div>
-              <h2 className="text-lg font-semibold text-navy">
-                Engineering approach
-              </h2>
+              <h2 className="text-lg font-semibold text-navy">How we work</h2>
               <ul className="mt-4 space-y-3">
                 {[
-                  "Offline evaluation suites before any production traffic",
-                  "Confidence thresholds defined per decision type, not globally",
-                  "Workflow engines (Temporal) for stateful, failure-prone agent logic",
-                  "Structured inter-agent interfaces — JSON schemas, not free-text",
-                  "Weekly model retraining with regression gates",
+                  "Senior, staff, and principal engineers — not junior outsourcing",
+                  "Engineers integrated into client teams with direct reporting lines",
+                  "Flexible team scaling without long-term headcount commitment",
+                  "Structured transition plans for legacy modernization projects",
+                  "Overlap with US time zones for real-time collaboration",
                 ].map((item) => (
-                  <li key={item} className="text-sm text-slate-600 flex gap-2">
+                  <li key={item} className="flex gap-2 text-sm text-slate-600">
                     <span className="text-steel">→</span>
                     {item}
                   </li>
@@ -113,35 +135,36 @@ export default function AboutPage() {
               </ul>
             </div>
             <div>
-              <h2 className="text-lg font-semibold text-navy">
-                Security & compliance
-              </h2>
+              <h2 className="text-lg font-semibold text-navy">Industries</h2>
               <ul className="mt-4 space-y-3">
                 {[
-                  "ISO 27001 certified, SOC 2 Type II audited",
-                  "GDPR-ready data processing with documented controls",
-                  "HIPAA-compliant deployments for healthcare clients",
-                  "On-premise and VPC deployment options",
-                  "Full audit logging for AI decisions and human overrides",
+                  "Financial services and insurance",
+                  "Healthcare and healthtech",
+                  "Logistics and transportation",
+                  "E-commerce and retail",
+                  "Education and e-learning",
+                  "Manufacturing and enterprise SaaS",
                 ].map((item) => (
-                  <li key={item} className="text-sm text-slate-600 flex gap-2">
+                  <li key={item} className="flex gap-2 text-sm text-slate-600">
                     <span className="text-steel">→</span>
                     {item}
                   </li>
                 ))}
               </ul>
-              <div className="mt-6 flex gap-3">
-                <span className="badge-steel">ISO 27001</span>
-                <span className="badge-steel">SOC 2</span>
-                <span className="badge-steel">GDPR Ready</span>
-                <span className="badge-steel">HIPAA</span>
-              </div>
             </div>
           </div>
-          <div className="mt-10 text-center">
+          <div className="mt-10 flex flex-wrap items-center gap-4">
             <Link href="/methodology" className="btn-outline">
               Our Methodology
             </Link>
+            <a
+              href="https://belitsoft.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-steel underline"
+            >
+              belitsoft.com →
+            </a>
           </div>
         </div>
       </section>

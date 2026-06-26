@@ -4,120 +4,112 @@ import { useState } from "react";
 import Link from "next/link";
 
 export function ROICalculator() {
-  const [teamSize, setTeamSize] = useState(50);
-  const [avgSalary, setAvgSalary] = useState(75000);
-  const [automationRate, setAutomationRate] = useState(35);
-  const [processHours, setProcessHours] = useState(30);
+  const [teamSize, setTeamSize] = useState(20);
+  const [processHours, setProcessHours] = useState(10);
+  const [automationRate, setAutomationRate] = useState(15);
 
-  const annualLaborCost = teamSize * avgSalary;
-  const automatableHours = processHours * (automationRate / 100);
-  const hoursPerYear = automatableHours * teamSize * 48;
-  const annualSavings = (hoursPerYear / 2080) * avgSalary;
-  const implementationCost = teamSize * 1200;
-  const paybackMonths = Math.ceil((implementationCost / annualSavings) * 12);
+  const totalManualHours = teamSize * processHours * 48;
+  const potentiallyAutomatable = totalManualHours * (automationRate / 100);
+  const realisticSavings = potentiallyAutomatable * 0.5;
+  const hoursPerWeek = Math.round(realisticSavings / 48);
+
+  let impactLabel = "Modest";
+  let impactDesc =
+    "Typical for a first pilot on one workflow segment. Validates approach before broader rollout.";
+  if (hoursPerWeek >= 80) {
+    impactLabel = "Significant";
+    impactDesc =
+      "Indicates a high-volume, repetitive workflow — strong candidate for agent automation with human review on exceptions.";
+  } else if (hoursPerWeek >= 30) {
+    impactLabel = "Moderate";
+    impactDesc =
+      "Meaningful capacity freed for higher-value work. Exact impact depends on workflow complexity and data quality.";
+  }
 
   return (
     <section className="section-padding bg-slate-50" id="roi-calculator">
       <div className="container-content">
-        <div className="grid gap-10 lg:grid-cols-2">
+        <div className="grid gap-8 lg:grid-cols-2">
           <div>
-            <h2 className="section-title">Estimate automation savings</h2>
-            <p className="mt-3 text-slate-600">
-              Rough model for back-office workflow automation. Adjust inputs
-              to match your team. For a precise analysis, request an assessment.
+            <h2 className="section-title">Estimate time reallocation potential</h2>
+            <p className="mt-3 text-sm text-slate-600">
+              Rough indicator of how much manual effort could be redirected from
+              repetitive tasks. This is not a financial projection — actual results
+              depend on workflow design, exception rates, and implementation scope.
             </p>
 
-            <div className="mt-8 space-y-6">
+            <div className="mt-6 space-y-5">
               <div>
                 <label className="text-sm font-medium text-navy">
-                  Team size: {teamSize}
-                </label>
-                <input
-                  type="range"
-                  min={10}
-                  max={500}
-                  value={teamSize}
-                  onChange={(e) => setTeamSize(Number(e.target.value))}
-                  className="mt-2 w-full accent-steel"
-                />
-              </div>
-              <div>
-                <label className="text-sm font-medium text-navy">
-                  Average fully-loaded salary: ${avgSalary.toLocaleString()}
-                </label>
-                <input
-                  type="range"
-                  min={40000}
-                  max={150000}
-                  step={5000}
-                  value={avgSalary}
-                  onChange={(e) => setAvgSalary(Number(e.target.value))}
-                  className="mt-2 w-full accent-steel"
-                />
-              </div>
-              <div>
-                <label className="text-sm font-medium text-navy">
-                  Hours/week on automatable tasks: {processHours}h
+                  People involved in this workflow: {teamSize}
                 </label>
                 <input
                   type="range"
                   min={5}
-                  max={40}
-                  value={processHours}
-                  onChange={(e) => setProcessHours(Number(e.target.value))}
-                  className="mt-2 w-full accent-steel"
+                  max={100}
+                  value={teamSize}
+                  onChange={(e) => setTeamSize(Number(e.target.value))}
+                  className="mt-1 w-full accent-steel"
                 />
               </div>
               <div>
                 <label className="text-sm font-medium text-navy">
-                  Expected automation rate: {automationRate}%
+                  Hours/week on repetitive tasks: {processHours}h
                 </label>
                 <input
                   type="range"
-                  min={10}
-                  max={80}
+                  min={3}
+                  max={25}
+                  value={processHours}
+                  onChange={(e) => setProcessHours(Number(e.target.value))}
+                  className="mt-1 w-full accent-steel"
+                />
+              </div>
+              <div>
+                <label className="text-sm font-medium text-navy">
+                  Share of tasks suitable for automation: {automationRate}%
+                </label>
+                <input
+                  type="range"
+                  min={5}
+                  max={30}
                   value={automationRate}
                   onChange={(e) => setAutomationRate(Number(e.target.value))}
-                  className="mt-2 w-full accent-steel"
+                  className="mt-1 w-full accent-steel"
                 />
+                <p className="mt-1 text-xs text-slate-500">
+                  Enterprise workflows typically retain human review at 50–70% of decision points.
+                </p>
               </div>
             </div>
           </div>
 
           <div className="card bg-white">
-            <h3 className="text-lg font-semibold text-navy">Projected annual impact</h3>
-            <div className="mt-6 space-y-4">
+            <h3 className="text-base font-semibold text-navy">Indicative impact</h3>
+            <p className="mt-1 text-xs text-slate-500">Illustrative estimate only</p>
+            <div className="mt-5 space-y-4">
               <div className="flex justify-between border-b border-slate-100 pb-3">
-                <span className="text-sm text-slate-600">Current annual labor cost</span>
-                <span className="font-medium text-navy">
-                  ${annualLaborCost.toLocaleString()}
-                </span>
-              </div>
-              <div className="flex justify-between border-b border-slate-100 pb-3">
-                <span className="text-sm text-slate-600">Estimated annual savings</span>
-                <span className="text-xl font-semibold text-steel">
-                  ${Math.round(annualSavings).toLocaleString()}
+                <span className="text-sm text-slate-600">Capacity potentially freed</span>
+                <span className="text-lg font-semibold text-steel">
+                  ~{hoursPerWeek} hrs/week
                 </span>
               </div>
               <div className="flex justify-between border-b border-slate-100 pb-3">
-                <span className="text-sm text-slate-600">Est. implementation cost</span>
-                <span className="font-medium text-navy">
-                  ${implementationCost.toLocaleString()}
-                </span>
+                <span className="text-sm text-slate-600">Impact level</span>
+                <span className="font-medium text-navy">{impactLabel}</span>
               </div>
-              <div className="flex justify-between">
-                <span className="text-sm text-slate-600">Estimated payback period</span>
-                <span className="font-medium text-navy">
-                  {paybackMonths > 0 ? `${paybackMonths} months` : "—"}
-                </span>
-              </div>
+              <p className="text-sm text-slate-600">{impactDesc}</p>
             </div>
-            <p className="mt-6 text-xs text-slate-500">
-              Model assumes 48 working weeks/year. Does not include infrastructure
-              or ongoing model maintenance costs. Actual results vary by workflow complexity.
+            <p className="mt-5 text-xs leading-relaxed text-slate-500">
+              Calculation applies a 50% realism factor to account for exception handling,
+              human review stages, and partial automation. Does not include implementation
+              timeline or cost. A scoped discovery phase produces workflow-specific estimates.
             </p>
-            <Link href="/contact?type=assessment" className="btn-primary mt-6 w-full text-center">
-              Request Detailed ROI Analysis
+            <Link
+              href="/contact?type=consultation"
+              className="btn-primary mt-5 w-full text-center"
+            >
+              Discuss Your Workflow
             </Link>
           </div>
         </div>

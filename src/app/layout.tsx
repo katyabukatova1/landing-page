@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s | Meridian AI Engineering",
   },
   description:
-    "We build production AI agents for enterprise transformation. Insurance, healthcare, finance, logistics, and education. 40+ agents deployed.",
+    "Enterprise AI engineering for workflow automation. AI agents for insurance, healthcare, finance, distribution, retail, logistics, and education.",
   keywords: [
     "AI agents",
     "enterprise AI solutions",

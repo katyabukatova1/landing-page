@@ -5,7 +5,18 @@ export type Industry =
   | "ecommerce"
   | "education"
   | "logistics"
-  | "retail";
+  | "distribution"
+  | "retail"
+  | "manufacturing";
+
+export type AgentCategory =
+  | "document-intelligence"
+  | "conversational"
+  | "decision-scoring"
+  | "forecasting-optimization"
+  | "computer-vision"
+  | "orchestration"
+  | "compliance-risk";
 
 export type AgentFunction = "ops" | "sales" | "support" | "analytics";
 
@@ -16,8 +27,10 @@ export interface Agent {
   slug: string;
   name: string;
   industry: Industry;
+  industries?: Industry[];
   function: AgentFunction;
   maturity: MaturityLevel;
+  category?: AgentCategory;
   description: string;
   businessPains: string[];
   dataSources: string;
@@ -27,6 +40,25 @@ export interface Agent {
   quantityMetrics: { label: string; value: string }[];
   examples: string[];
   featured?: boolean;
+  inputs?: string;
+  outputs?: string;
+  integrations?: string[];
+  decisionPoints?: string[];
+  humanReviewStages?: string[];
+  workflowSteps?: string[];
+}
+
+export interface UseCase {
+  id: string;
+  slug: string;
+  title: string;
+  industry: Industry;
+  businessProblem: string;
+  scenario: string;
+  affectedFunctions: string[];
+  currentProcess: string;
+  desiredOutcome: string;
+  relatedAgentIds: string[];
 }
 
 export interface CaseStudy {
