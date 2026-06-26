@@ -5,85 +5,46 @@ import Link from "next/link";
 
 const dimensions = [
   {
+    id: "workflow",
+    label: "Workflow clarity",
+    question: "Do you have a specific process where manual steps create bottlenecks?",
+    lowMsg: "Many clients start here. We help identify and prioritize the highest-impact workflow during discovery.",
+    highMsg: "Strong starting point. A defined workflow lets us move quickly to a scoped pilot.",
+  },
+  {
     id: "data",
-    label: "Data Infrastructure",
-    question: "Can your teams access, query, and trust the data needed for AI agent deployment?",
-    options: [
-      { label: "Data is siloed; no centralized access", score: 1 },
-      { label: "Some data accessible via manual exports", score: 2 },
-      { label: "Data warehouse exists but quality is inconsistent", score: 3 },
-      { label: "Clean, accessible data with documented lineage", score: 4 },
-      { label: "Real-time data pipelines with quality monitoring", score: 5 },
-    ],
+    label: "Data access",
+    question: "Can your teams access the data this workflow depends on?",
+    lowMsg: "Data gaps are common and solvable. We audit sources and design integration paths as part of the engagement.",
+    highMsg: "Accessible data accelerates prototyping. We validate quality before building.",
   },
   {
-    id: "ml",
-    label: "ML Engineering Capability",
-    question: "Does your organization have the engineering capacity to build and operate ML systems?",
-    options: [
-      { label: "No ML engineering team", score: 1 },
-      { label: "Data scientists but no ML engineers", score: 2 },
-      { label: "Small ML team focused on analytics", score: 3 },
-      { label: "ML engineering team with production experience", score: 4 },
-      { label: "MLOps infrastructure with CI/CD for models", score: 5 },
-    ],
+    id: "systems",
+    label: "System integration",
+    question: "Are the systems this workflow touches reachable via API or export?",
+    lowMsg: "Legacy integration is a core part of our work — ERP, EHR, WMS, and custom systems.",
+    highMsg: "Existing integrations reduce implementation risk. We map connection points in week one.",
   },
   {
-    id: "governance",
-    label: "AI Governance",
-    question: "Are AI governance controls operational, not just documented?",
-    options: [
-      { label: "No AI governance framework", score: 1 },
-      { label: "Policies exist but are not enforced", score: 2 },
-      { label: "Basic review process for AI projects", score: 3 },
-      { label: "Operational controls: monitoring, audit logs, rollback", score: 4 },
-      { label: "Full governance with automated compliance checks", score: 5 },
-    ],
+    id: "stakeholders",
+    label: "Stakeholder alignment",
+    question: "Is there a process owner willing to co-design the solution with your team?",
+    lowMsg: "We facilitate stakeholder workshops to build alignment before development starts.",
+    highMsg: "Engaged process owners are the strongest predictor of successful adoption.",
   },
   {
-    id: "usecase",
-    label: "Use Case Clarity",
-    question: "Can you articulate a specific workflow, measurable outcome, and failure cost for your top AI use case?",
-    options: [
-      { label: "Exploring AI opportunities broadly", score: 1 },
-      { label: "Several ideas but no prioritization", score: 2 },
-      { label: "Top use case identified but not validated", score: 3 },
-      { label: "Validated use case with ROI estimate", score: 4 },
-      { label: "Use case with baseline metrics and success criteria", score: 5 },
-    ],
-  },
-  {
-    id: "change",
-    label: "Change Management",
-    question: "How prepared is your organization to adopt AI agents in existing workflows?",
-    options: [
-      { label: "No change management plan", score: 1 },
-      { label: "Awareness but no stakeholder buy-in", score: 2 },
-      { label: "Executive sponsorship but limited team engagement", score: 3 },
-      { label: "Co-design approach with end-user involvement", score: 4 },
-      { label: "Proven adoption playbook from prior automation", score: 5 },
-    ],
-  },
-  {
-    id: "security",
-    label: "Security & Compliance",
-    question: "Can your security posture support AI agent deployment with sensitive data?",
-    options: [
-      { label: "No security review process for AI", score: 1 },
-      { label: "Basic security policies but no AI-specific controls", score: 2 },
-      { label: "Security review for AI projects but slow", score: 3 },
-      { label: "AI security framework with data classification", score: 4 },
-      { label: "Full compliance: HIPAA/SOC2/GDPR with AI audit trails", score: 5 },
-    ],
+    id: "compliance",
+    label: "Compliance context",
+    question: "Are there regulatory or audit requirements for this workflow?",
+    lowMsg: "Regulated environments are our standard context. Human review gates and audit trails are built in.",
+    highMsg: "Clear compliance requirements help us design the right automation boundaries from day one.",
   },
 ];
 
-function getMaturityLevel(avg: number) {
-  if (avg < 2) return { level: "Exploring", color: "text-red-600", desc: "Foundation building needed before agent deployment." };
-  if (avg < 3) return { level: "Developing", color: "text-orange-600", desc: "Some capabilities exist. Start with a focused pilot." };
-  if (avg < 4) return { level: "Advancing", color: "text-yellow-600", desc: "Good foundation. Ready for production agent pilots." };
-  if (avg < 4.5) return { level: "Mature", color: "text-green-600", desc: "Strong readiness. Scale agents across workflows." };
-  return { level: "Leading", color: "text-steel", desc: "Enterprise-ready. Focus on multi-agent orchestration." };
+function getReadinessLabel(avg: number) {
+  if (avg < 2.5) return "Ready to explore";
+  if (avg < 3.5) return "Ready for a pilot";
+  return "Ready to move fast";
 }
 
 export function AIReadinessAssessment() {
@@ -95,67 +56,87 @@ export function AIReadinessAssessment() {
     answered > 0
       ? Object.values(scores).reduce((a, b) => a + b, 0) / answered
       : 0;
-  const maturity = getMaturityLevel(avgScore);
+  const readiness = getReadinessLabel(avgScore);
+  const progress = Math.round((answered / total) * 100);
 
   return (
     <section className="section-padding bg-white" id="assessment">
-      <div className="container-content">
-        <div className="grid gap-10 lg:grid-cols-2">
-          <div>
-            <h2 className="section-title">Evaluate your AI maturity</h2>
-            <p className="mt-3 text-slate-600">
-              Six dimensions that predict whether an AI agent project succeeds or stalls.
-              Based on our assessment of 85 enterprise organizations.
-            </p>
-            <p className="mt-4 text-sm text-slate-500">
-              {answered} of {total} dimensions assessed
-            </p>
+      <div className="container-content max-w-4xl">
+        <div className="text-center">
+          <h2 className="section-title">Where to start with AI agents</h2>
+          <p className="mt-2 text-sm text-slate-600">
+            A short self-check to identify your best starting point. There are no wrong
+            answers — most enterprise clients begin with one or two gaps we help close
+            during discovery.
+          </p>
+          <div className="mx-auto mt-4 h-1.5 max-w-md overflow-hidden rounded-full bg-slate-100">
+            <div
+              className="h-full bg-steel transition-all"
+              style={{ width: `${progress}%` }}
+            />
           </div>
+          <p className="mt-2 text-xs text-slate-500">
+            {answered} of {total} questions answered
+          </p>
+        </div>
 
-          <div className="space-y-6">
-            {dimensions.map((dim) => (
-              <div key={dim.id} className="card">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+          {dimensions.map((dim) => {
+            const score = scores[dim.id];
+            const feedback =
+              score !== undefined
+                ? score >= 3
+                  ? dim.highMsg
+                  : dim.lowMsg
+                : null;
+
+            return (
+              <div key={dim.id} className="rounded border border-slate-200 p-4">
                 <h3 className="text-sm font-semibold text-navy">{dim.label}</h3>
                 <p className="mt-1 text-xs text-slate-500">{dim.question}</p>
-                <div className="mt-3 space-y-1">
-                  {dim.options.map((opt) => (
-                    <label
+                <div className="mt-3 flex gap-2">
+                  {[
+                    { label: "Not yet", score: 1 },
+                    { label: "Partially", score: 2 },
+                    { label: "Yes", score: 3 },
+                  ].map((opt) => (
+                    <button
                       key={opt.score}
-                      className={`flex cursor-pointer items-center gap-2 rounded px-2 py-1.5 text-xs transition-colors ${
+                      type="button"
+                      onClick={() =>
+                        setScores((prev) => ({ ...prev, [dim.id]: opt.score }))
+                      }
+                      className={`flex-1 rounded border px-2 py-2 text-xs transition-colors ${
                         scores[dim.id] === opt.score
-                          ? "bg-steel-50 text-steel-700"
-                          : "text-slate-600 hover:bg-slate-50"
+                          ? "border-steel bg-steel-50 text-steel-700"
+                          : "border-slate-200 text-slate-600 hover:border-slate-300"
                       }`}
                     >
-                      <input
-                        type="radio"
-                        name={dim.id}
-                        className="accent-steel"
-                        checked={scores[dim.id] === opt.score}
-                        onChange={() =>
-                          setScores((prev) => ({ ...prev, [dim.id]: opt.score }))
-                        }
-                      />
                       {opt.label}
-                    </label>
+                    </button>
                   ))}
                 </div>
+                {feedback && (
+                  <p className="mt-3 text-xs leading-relaxed text-steel-700">
+                    {feedback}
+                  </p>
+                )}
               </div>
-            ))}
-          </div>
+            );
+          })}
         </div>
 
         {answered === total && (
-          <div className="mt-10 rounded border border-steel-200 bg-steel-50 p-8 text-center">
-            <p className="text-sm text-slate-500">Your AI maturity level</p>
-            <p className={`mt-2 text-3xl font-semibold ${maturity.color}`}>
-              {maturity.level}
-            </p>
+          <div className="mt-8 rounded border border-steel-200 bg-steel-50 p-6 text-center">
+            <p className="text-xs text-slate-500">Recommended next step</p>
+            <p className="mt-1 text-2xl font-semibold text-navy">{readiness}</p>
             <p className="mt-2 text-sm text-slate-600">
-              Score: {avgScore.toFixed(1)} / 5.0 — {maturity.desc}
+              Regardless of where you score today, a structured discovery phase
+              defines the fastest path to a working pilot. Most engagements start
+              with a single workflow and expand from validated results.
             </p>
-            <Link href="/contact?type=assessment" className="btn-primary mt-6">
-              Get a Detailed Assessment Report
+            <Link href="/contact?type=consultation" className="btn-primary mt-4">
+              Schedule a Consultation
             </Link>
           </div>
         )}

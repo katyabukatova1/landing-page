@@ -18,8 +18,9 @@ export default function ArchitecturePage() {
             Architecture Gallery
           </h1>
           <p className="mt-4 max-w-2xl text-slate-300">
-            Reusable architecture patterns from 40+ production deployments.
-            We adapt these to your data, systems, and compliance requirements.
+            Proven architectural approaches for enterprise AI agent deployment.
+            Patterns emphasize security, scalability, and adaptability to your
+            data sources, systems, and compliance requirements.
           </p>
         </div>
       </section>

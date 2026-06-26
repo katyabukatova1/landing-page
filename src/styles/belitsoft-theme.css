@@ -1,0 +1,101 @@
+@tailwind components;
+
+@layer components {
+  .theme-belitsoft {
+    @apply font-sans text-belitsoft-gray-text;
+  }
+
+  .theme-belitsoft .bs-container {
+    @apply mx-auto max-w-content px-4 sm:px-6 lg:px-8;
+  }
+
+  .theme-belitsoft .bs-section {
+    @apply py-14 md:py-16 lg:py-20;
+  }
+
+  /* Primary CTA — red per brand book */
+  .theme-belitsoft .bs-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-belitsoft-red px-7 py-3 text-sm font-semibold uppercase tracking-wide text-white shadow-belitsoft transition-all hover:bg-belitsoft-red-600 hover:shadow-belitsoft-lg;
+  }
+
+  /* Secondary CTA — green filled */
+  .theme-belitsoft .bs-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-belitsoft-green px-7 py-3 text-sm font-semibold uppercase tracking-wide text-white transition-colors hover:bg-belitsoft-green-600;
+  }
+
+  /* Outline — green border */
+  .theme-belitsoft .bs-btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border-2 border-belitsoft-green px-7 py-3 text-sm font-semibold uppercase tracking-wide text-belitsoft-green transition-colors hover:bg-belitsoft-green hover:text-white;
+  }
+
+  /* Ghost / text link with arrow */
+  .theme-belitsoft .bs-btn-link {
+    @apply inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-belitsoft-dark transition-colors hover:text-belitsoft-green;
+  }
+
+  .theme-belitsoft .bs-btn-link-green {
+    @apply inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-belitsoft-green transition-colors hover:text-belitsoft-green-600;
+  }
+
+  .theme-belitsoft .bs-card {
+    @apply relative overflow-hidden rounded-lg bg-white p-6 shadow-belitsoft transition-shadow hover:shadow-belitsoft-lg;
+  }
+
+  .theme-belitsoft .bs-card-arc::before {
+    content: "";
+    @apply pointer-events-none absolute -right-8 -top-8 h-32 w-32 rounded-full bg-belitsoft-gray-100 opacity-60;
+  }
+
+  .theme-belitsoft .bs-card-num {
+    @apply flex h-8 w-8 items-center justify-center rounded-full bg-belitsoft-gray-100 text-sm font-semibold text-belitsoft-gray-600;
+  }
+
+  .theme-belitsoft .bs-badge {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .theme-belitsoft .bs-badge-primary {
+    display: inline-flex;
+    align-items: center;
+    @apply rounded-full px-3 py-1 text-xs font-medium bg-belitsoft-green-50 text-belitsoft-green-700;
+  }
+
+  .theme-belitsoft .bs-badge-gray {
+    display: inline-flex;
+    align-items: center;
+    @apply rounded-full px-3 py-1 text-xs font-medium bg-belitsoft-gray-100 text-belitsoft-gray-600;
+  }
+
+  .theme-belitsoft .bs-title {
+    @apply text-2xl font-bold text-belitsoft-dark md:text-3xl lg:text-4xl;
+  }
+
+  .theme-belitsoft .bs-title-sm {
+    @apply text-xl font-bold text-belitsoft-dark md:text-2xl;
+  }
+
+  .theme-belitsoft .bs-link {
+    @apply font-semibold text-belitsoft-green underline decoration-belitsoft-green/40 underline-offset-4 transition-colors hover:text-belitsoft-green-600 hover:decoration-belitsoft-green;
+  }
+
+  .theme-belitsoft .bs-link-plain {
+    @apply font-semibold text-belitsoft-green transition-colors hover:text-belitsoft-green-600;
+  }
+
+  .theme-belitsoft .bs-cta-banner {
+    @apply relative overflow-hidden rounded-lg bg-belitsoft-green px-8 py-10 md:px-12 md:py-14;
+  }
+
+  .theme-belitsoft .bs-cta-banner::after {
+    content: "";
+    @apply pointer-events-none absolute -bottom-16 -right-16 h-64 w-64 rounded-full bg-white/10;
+  }
+
+  .theme-belitsoft h1,
+  .theme-belitsoft h2,
+  .theme-belitsoft h3,
+  .theme-belitsoft h4 {
+    @apply font-sans text-belitsoft-dark;
+  }
+}

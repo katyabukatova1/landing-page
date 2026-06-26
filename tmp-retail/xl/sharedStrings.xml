@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" count="194" uniqueCount="183"><si><t>AI Agent</t></si><si><t>Description</t></si><si><t>Business Pains</t></si><si><t>Process Description (Data → Agent → Action)</t></si><si><t>Business Impact: Quality &amp; Quantity</t></si><si><t>Examples</t></si><si><t>AI Demand Forecasting &amp; Inventory Optimization Agent</t></si><si><t>An intelligent agent that accurately predicts future demand and autonomously optimizes inventory levels across the entire supply chain. It analyzes promotions, seasonality, weather, and market trends in real time to reduce excess stock and prevent stockouts.</t></si><si><t>• Frozen working capital: Excess stock in low-demand categories locks liquidity 
+• Poor forecast accuracy: Reliance on manual spreadsheets fails to capture volatility 
+• Bullwhip effect: Small retail demand shifts cause massive, costly production spikes 
+• Expiry losses: Inaccurate planning leads to FEFO/FIFO mismanagement</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: POS data, historical sales, promotions, seasonality, weather, market trends, macroeconomic signals. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Probabilistic ML models + LLM-Reasoning (explains &quot;why&quot; demand is shifting). 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Dynamically sets safety stocks, reorder points and allocation across warehouses. Human-in-the-loop for high-impact decisions.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Shifts planning culture from gut-feeling to proactive, explainable, data-driven decision making 
+• Dramatically improves resilience to market shocks, promotions and seasonality 
+• Releases substantial working capital previously trapped in excess inventory 
+• Reduces waste, obsolescence and expiry losses across the network 
+• Enables planners to focus on strategic initiatives instead of manual forecasting 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Forecast accuracy ↑ 35–60%, Inventory levels ↓ 20–35%, DSI ↓ 15–25% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Unilever</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: &quot;Demand Sensing&quot; AI — reduced inventory by 15% while syncing daily sales with production. 
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Nestlé</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: &quot;Cognitive Planning&quot; — AI justifies stock levels to humans in plain language. </t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Walmart</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Global AI forecasting system.</t></r></si><si><t>Autonomous Replenishment Agent</t></si><si><t>An autonomous AI agent that continuously monitors stock levels at warehouses and customer locations and automatically generates replenishment orders. It significantly reduces manual planning work while improving service levels and minimizing lost sales.</t></si><si><t>• Frequent store stockouts: Manual ordering is too slow for fast-moving items 
+• Administrative OPEX: High cost of maintaining large teams for routine procurement 
+• Lost revenue: Empty shelves directly translate to lost sales and brand switching 
+• Urgent logistics: Last-minute orders increase emergency freight costs</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Real-time stock levels, lead times, sales velocity, promotions. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Multi-agent Reinforcement Learning optimized for profit-per-SKU. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Autonomously triggers purchase orders. Generative AI allows planners to ask &quot;Status of order X?&quot; via voice/chat.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Quality</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve"> 
+• Frees planners to focus on strategic supplier negotiations instead of routine work 
+• Achieves near zero-error buying in high-volume operations
+• Significantly increases product availability and customer service levels 
+• Reduces emergency deliveries and associated costs 
+• Improves overall supply chain reliability and trust with retail partners 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Service level ↑ 15–30%, OOS ↓ 25–45%, PO processing labor savings 60–80% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Walmart</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: &quot;Global Replenishment&quot; — AI autonomously manages 100k+ SKUs. 
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>BigBasket</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Automates 90% of buying decisions via AI agents.</t></r></si><si><t>AI Route &amp; Fleet Optimization Agent</t></si><si><t>An AI agent that builds and dynamically optimizes delivery routes considering traffic, vehicle capacity, delivery windows, and order priorities. It reduces transportation costs and improves delivery speed and reliability.</t></si><si><t>• High transport costs: Rising fuel prices and inefficient vehicle utilization 
+• Empty runs: Trucks returning or driving without optimal load density 
+• Delivery delays: Fixed routes fail in dense urban traffic (Baku/regions) 
+• Driver turnover: Unfair or chaotic scheduling leads to high staff attrition</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: GPS, real-time traffic, order density, truck capacity, delivery windows. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Spatial AI + Combinatorial Optimization (meta-heuristics). 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Delivers real-time, sequence-optimized routes to driver mobile apps with dynamic re-routing.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Improves driver satisfaction with fair and predictable workloads 
+• Increases On-Time-In-Full (OTIF) delivery performance 
+• Significantly reduces fuel consumption and maintenance costs 
+• Lowers CO₂ emissions (strong ESG benefit) 
+• Enhances customer satisfaction through more reliable deliveries 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Transport costs ↓ 12–25%, mileage efficiency ↑ 15–30% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>UPS (ORION)</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Saves ~100 million miles/year. 
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Coca-Cola HBC</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: &quot;Green Logistics&quot; AI — reduced delivery time and fuel consumption.</t></r></si><si><t>Supply Chain Control Tower Agent</t></si><si><t>The central “nervous system” of the supply chain. A multi-agent platform that aggregates data from all systems, provides real-time end-to-end visibility, detects risks early, and supports fast, informed decision-making at all levels.</t></si><si><t>• Siloed data: Production and Retail departments operate in isolation 
+• Slow reaction: Disruptions take days to identify and solve 
+• Lack of E2E visibility: Management lacks a &quot;single source of truth&quot; 
+• Risk vulnerability: No simulation tools for &quot;what-if&quot; scenarios</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: ERP, WMS, TMS, external news/reports + Digital Twin simulation. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Multi-agent Orchestrator with LLM interface. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Identifies risks, simulates scenarios, proposes solutions. Conversational interface for C-level.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Provides complete end-to-end visibility and true organizational agility 
+• Enables C-level executives to get instant insights via natural conversation 
+• Shifts the company from reactive firefighting to proactive supply chain mastery 
+• Greatly improves cross-departmental coordination 
+• Reduces impact of disruptions through early warning and simulation 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Decision latency ↓ 50–80%, disruption costs ↓ 20–40% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">P&amp;G: </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">&quot;Decision Cockpit&quot; — CEO can query any product line in seconds. 
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Schneider Electric:</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve"> Self-healing supply chain using multi-agent AI.</t></r></si><si><t>Supplier Risk &amp; Resilience Agent</t></si><si><t>An AI agent that continuously monitors supplier performance and external risks (news, weather, geopolitical events) to predict potential disruptions. It proactively alerts teams and recommends alternative suppliers.</t></si><si><t>• Supplier Unreliability: Sudden delays or short-shipments 
+• Lack of Visibility: No real-time tracking of global/local risks 
+• Dependency Risk: Over-reliance on single vendors without alternatives</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Internal vendor KPIs, global news, shipping delays, credit scores. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: NLP-based Risk Engine + Predictive ML. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Flags at-risk shipments and suggests alternative suppliers.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Creates early-warning system for potential disruptions 
+• Reduces dependency on single suppliers through smart alternative sourcing 
+• Shifts procurement from reactive to proactive and risk-aware 
+• Improves negotiation position with data-backed insights 
+• Significantly strengthens overall supply chain resilience 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Supply disruptions ↓ 30–50% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>BMW</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: &quot;PartChain&quot; AI for supplier risk prediction. 
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>P&amp;G</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: AI monitors news and weather to prevent supply crises.</t></r></si><si><t>Warehouse Operations &amp; Productivity Agent</t></si><si><t>An AI agent that optimizes all warehouse operations — smart slotting, intelligent picking paths, task allocation, and quality control — resulting in higher productivity and lower operational costs.</t></si><si><t>• Low Picking Productivity: Staff spend too much time walking 
+• Suboptimal Slotting: High-velocity items in poor locations 
+• Task Bottlenecks and congestion during peaks 
+• Long onboarding time for new employees</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: WMS, IoT sensors, warehouse layout, demand trends. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Spatial Optimization + Picking Path AI. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Sends dynamic next-task sequences to handhelds/AR glasses.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Dramatically streamlines warehouse operations and reduces idle time 
+• Enables faster onboarding and reduces dependency on experienced staff 
+• Minimizes picking errors and improves order accuracy 
+• Reduces physical strain and improves staff retention 
+• Increases overall warehouse throughput and capacity 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Productivity ↑ 25–45%, labor costs ↓ 15–30%, picking errors ↓ 30–60% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>DHL</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: &quot;Smart Warehouse&quot; AI — 25%+ labor efficiency gain. 
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Ocado</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: World-leading AI-driven warehouse optimization.</t></r></si><si><t>Returns &amp; Claims Optimization Agent</t></si><si><t>An AI agent that automates the entire returns and claims process using computer vision and anomaly detection. It speeds up processing, reduces fraudulent claims, and maximizes value recovery from returned goods.</t></si><si><t>• High Return Rates and costly reverse logistics 
+• Slow Claims Processing: Manual auditing takes weeks 
+• Fraudulent Claims and leakage 
+• Lost value in returned goods</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Returns history, photos (CV), POS logs, customer data. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Computer Vision + Anomaly Detection. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Auto-approves trusted claims and optimizes reverse logistics path.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Accelerates claims processing from weeks to minutes 
+• Reduces leakage from invalid and fraudulent claims 
+• Improves cash flow and B2B partner relationships 
+• Optimizes recovery and resale of returned goods 
+• Reduces back-office workload significantly 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Processing time ↓ 40–60%, invalid claims ↓ 30–50% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Amazon</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Advanced Returns AI saving millions in logistics. 
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>UPS Reverse Logistics</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: AI optimizes return handling and staffing.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Business Impact (Quantity): </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>Based on industry benchmarks from leading FMCG and retail companies, implementations of these AI agents typically deliver substantial improvements in efficiency, working capital optimization, and profitability. Exact figures and expected ROI will be calculated after analyzing your company’s data</t></r></si><si><t xml:space="preserve">Business Pains </t></si><si><t>Shelf Intelligence &amp; Computer Vision Agent</t></si><si><t>An AI agent powered by computer vision that monitors store shelves in real time, detects out-of-stocks and planogram violations, and instantly sends restocking tasks to store staff.</t></si><si><t>• &quot;Ghost&quot; out-of-stocks: Items are in the backroom but not on the shelf.
+• Planogram non-compliance: Products placed in the wrong spots, losing sales.
+• Manual audit costs: Staff spends hours daily checking shelves instead of selling.
+• Hidden losses: Out-of-stocks that remain unnoticed for days.</t></si><si><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Data</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: CCTV / Fixed Cameras / Mobile photos.
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Agent</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: Edge-Computing Computer Vision for zero-latency gap recognition.
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Action</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t>: Alerts staff app. Insights shared with Distribution for auto-refill.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Achieves near-perfect shelf execution and visual standards 
+• Dramatically improves product visibility and conversion rates 
+• Reduces manual monitoring labor significantly 
+• Creates consistent brand experience across all stores 
+• Enables data-driven feedback loop to Distribution 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Shelf compliance ↑ 30–60%, Shelf OOS ↓ 40–70% </t></r></si><si><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Carrefour</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: &quot;Smart Shelf&quot; — uses AI to detect OOS in seconds. Linked to warehouse for automated &quot;Express&quot; restocking.
+
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Walgreens</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t>: CV ensures 100% compliance for brand-paid shelf spots.</t></r></si><si><t>Dynamic Pricing &amp; Promotion Agent</t></si><si><t>An intelligent agent that analyzes demand, competitor prices, inventory levels, and customer behavior to dynamically optimize regular prices and promotional mechanics, maximizing margins and promotion ROI.</t></si><si><t>• Margin erosion: Applying &quot;blanket&quot; discounts that aren't necessary.
+• Slow response: Competitors change prices in hours; your team takes days.
+• Low promo ROI: High marketing spend with minimal incremental sales lift.
+• Manual price errors: Incorrect price tags on shelves causing customer friction.</t></si><si><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Data</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: Competitor prices, stock, elasticity.
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Agent</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: Reinforcement Learning (RL) engine with &quot;Guardrails&quot; for safe price shifts.
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Action</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t>: Updates ESL (Electronic Labels) &amp; App automatically.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Maximizes profitability on every SKU while remaining competitive 
+• Significantly improves promotion effectiveness and ROI 
+• Enables hyper-local and dynamic pricing strategies 
+• Reduces margin leakage from suboptimal decisions 
+• Strengthens competitive positioning in the market 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Gross margin ↑ 3–8%, Promo ROI ↑ 25–50% </t></r></si><si><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Tesco</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: &quot;Personalized Pricing&quot; — AI calculates unique discounts for 20M+ loyalty members in real-time.
+
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Amazon</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t>: &quot;Market Pulse&quot; — reprices millions of items based on inventory velocity and external trends.</t></r></si><si><t>Fresh &amp; Perishables Optimization Agent</t></si><si><t>A specialized AI agent for fresh and perishable categories. It predicts demand while considering shelf life and automatically optimizes ordering, allocation, and markdown decisions to minimize waste and maximize freshness.</t></si><si><t>• High spoilage/waste: Over-ordering fresh items leads to massive landfill waste.
+• Expiry losses: No dynamic markdown system to clear stock before it rots.
+• Inefficient ordering: Planners fail to account for the &quot;decay curve&quot; of perishables.
+• Customer distrust: Presence of near-expired products on shelves.</t></si><si><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Data</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: Production sync, expiry dates, footfall.
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Agent</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: Expiry-Aware Demand Sensing (Predicts &quot;Freshness Life Cycle&quot;).
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Action</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t>: Triggers dynamic markdowns (e.g., -30% as expiry nears).</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Dramatically reduces waste while maintaining superior freshness 
+• Improves customer perception of quality and value
+• Optimizes the full fresh chain from production to shelf 
+• Increases profitability of high-margin fresh categories 
+• Reduces over-ordering and emergency transfers 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Waste reduction ↓ 25–50% </t></r></si><si><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Lidl</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: &quot;Waste AI&quot; — predicts precise end-of-day demand for bakery/meat to optimize final-hour discounts.
+
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Afresh</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t>: Built specifically for Fresh; manages the &quot;decay curve&quot; of perishables via AI.</t></r></si><si><t>Store Operations Assistant Agent</t></si><si><t>A virtual AI assistant for store managers and staff. It analyzes real-time foot traffic and sales data to intelligently assign tasks, optimize staffing, and improve overall store execution and customer service.</t></si><si><t>• Low staff productivity: Employees performing the wrong tasks at the wrong time.
+• High labor costs: Overstaffing during slow hours; understaffing during peaks.
+• Poor peak service: Long checkout lines leading to cart abandonment.
+• Task fatigue: Staff overwhelmed by manual checklists and &quot;firefighting.&quot;</t></si><si><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Data</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: Real-time footfall, sales speed, schedules.
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Agent</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: Resource Orchestration AI that prioritizes tasks by business value.
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Action</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t>: Assigns &quot;Next Best Action&quot; to staff mobile apps.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Transforms store teams into highly productive and motivated units 
+• Optimizes labor allocation in real time according to actual demand 
+• Improves employee satisfaction and reduces turnover 
+• Maintains consistently high service levels 
+• Reduces cart abandonment during peak hours 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Staff productivity ↑ 20–40%, labor cost savings 15–30% </t></r></si><si><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>Target</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t xml:space="preserve">: &quot;MyStore Agent&quot; — automates tasking for 400k staff, focusing on high-impact customer interactions.
+
+</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><b/><color rgb="FF1F1F1F"/></rPr><t>H&amp;M</t></r><r><rPr><rFont val="&quot;Google Sans Text&quot;, sans-serif !important"/><color rgb="FF1F1F1F"/></rPr><t>: &quot;Live Scheduling&quot; — aligns staff shifts with footfall 1 hour in advance using AI.</t></r></si><si><t>Loss Prevention Agent</t></si><si><t>An AI agent that uses computer vision and transaction analysis to detect theft, fraud, and operational errors in real time, helping to significantly reduce shrinkage and improve store security.</t></si><si><t>• Shrinkage: Theft, fraud, and operational errors lead to significant revenue leakage
+• Lack of Visibility: Limited ability to detect losses in real time across stores
+• Manual Audits: Reactive investigations instead of proactive prevention
+• Process Gaps: Inconsistent compliance with store procedures</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: POS transactions, CCTV/video streams (CV), inventory logs, staff activity data
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Computer Vision + Anomaly Detection Engine (real-time monitoring of transactions and in-store behavior)
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Detects suspicious transactions and behaviors, flags anomalies in real time, and alerts store management for immediate action</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Provides real-time loss prevention and deterrence 
+• Significantly improves store control and compliance 
+• Reduces dependency on manual audits 
+• Creates safer and more professional store environment 
+• Increases transparency and accountability 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>• Shrinkage ↓ 20–40% 
+• Financial: Major direct profit protection</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Walmart</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Uses AI and computer vision to detect theft and scanning fraud in stores.
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Tesco</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Applies analytics to reduce shrinkage and improve store compliance.</t></r></si><si><t>Personalized Recommendation &amp; Customer AI Agent</t></si><si><t>An AI agent that delivers personalized product recommendations and offers to customers across all channels (mobile app, in-store digital screens, and checkout) based on their purchase history and behavior.</t></si><si><t>• Lack of Personalization: Same offers for all customers → missed upsell opportunities
+• Low Customer Retention: Limited engagement reduces repeat purchases
+• Inefficient Marketing Spend: Budget wasted on broad, untargeted campaigns
+• Poor Customer Insights: Limited understanding of behavior and preferences</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Loyalty program data, POS transactions, online behavior, customer profiles
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Personalization Engine (ML-based recommendation system + segmentation models)
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Delivers personalized offers, product recommendations, and targeted campaigns across channels (app, SMS, in-store)</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Significantly increases average basket size and lifetime value 
+• Strengthens customer loyalty and repeat purchase rate 
+• Improves marketing ROI through precise targeting 
+• Creates seamless omnichannel customer experience 
+• Turns data into actionable competitive advantage 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Basket size ↑ 8–20%, Retention ↑ 10–25% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Amazon</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Industry leader in AI-driven recommendations driving significant share of revenue.
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Carrefour</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Uses AI personalization to optimize promotions and loyalty programs.</t></r></si><si><t>Category Management Agent</t></si><si><t>An AI agent that supports category managers by recommending optimal product assortment, shelf allocation, and localized strategies for each store based on real sales performance and demand patterns.</t></si><si><t>• Poor Assortment Decisions: Wrong products in stores → lost sales and overstock
+• Low Shelf Productivity: Inefficient use of shelf space
+• Slow Reaction to Trends: Delayed response to changing customer demand
+• Manual Planning: Decisions based on intuition rather than data</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Data</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: POS sales data, inventory levels, store characteristics, customer demand patterns
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Agent</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Assortment Optimization Engine (ML models + demand clustering + performance analytics)
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Action</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Recommends optimal product assortment per store, adjusts product mix dynamically based on demand and performance</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quality
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Optimizes product assortment and shelf space productivity 
+• Increases sales per square meter 
+• Enables faster adaptation to local demand trends 
+• Reduces slow-moving inventory and overstock 
+• Provides data-backed category strategy and negotiations with suppliers 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Quantity
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>• Sales per m² ↑ 5–10%, inventory turnover ↑ 10–20% 
+• Financial: Significant profitability improvement</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Walmart</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Uses AI to localize assortment across stores.
+
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Kroger</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Applies data-driven category management to optimize shelf space and product mix.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Business Impact (Quantity): </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>Based on industry benchmarks from leading FMCG and retail companies, implementations of these AI agents typically deliver substantial improvements in efficiency, working capital optimization, and profitability. Exact figures and expected ROI will be calculated after analyzing your company’s data</t></r></si><si><t>AI-агент</t></si><si><t>Описание</t></si><si><t>Бизнес-проблемы</t></si><si><t>Процесс (Данные → Агент → Действие)</t></si><si><t>Бизнес-эффект: Качество и Количество</t></si><si><t>Примеры</t></si><si><t>AI-агент прогнозирования спроса и оптимизации запасов</t></si><si><t>Интеллектуальный агент, который точно прогнозирует будущий спрос и автономно оптимизирует уровни запасов по всей цепочке поставок. Анализирует промоакции, сезонность, погоду и рыночные тренды в реальном времени, чтобы сократить излишки и предотвратить дефицит.</t></si><si><t>• Замороженный оборотный капитал: избыточные запасы блокируют ликвидность 
+• Низкая точность прогнозов: ручные таблицы Excel не учитывают волатильность 
+• Эффект хлыста: небольшие колебания спроса вызывают резкие скачки производства 
+• Потери от истечения срока годности</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: POS-данные, исторические продажи, промоакции, сезонность, погода, рыночные тренды, макроэкономические сигналы. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Вероятностные ML-модели + LLM-рассуждения (объясняет «почему» меняется спрос). 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Динамически устанавливает страховые запасы, точки перезаказа и распределение по складам. Human-in-the-loop для ключевых решений.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Переход от интуитивного планирования к проактивному, объяснимому и data-driven принятию решений 
+• Повышение устойчивости к рыночным шокам 
+• Освобождение оборотного капитала 
+• Снижение отходов и устаревания 
+• Планировщики фокусируются на стратегии 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Точность прогноза ↑ 35–60%, запасы ↓ 20–35%, DSI ↓ 15–25% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Unilever</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: «Demand Sensing» — снижение запасов на 15% при ежедневной синхронизации продаж и производства.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Nestlé</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: «Cognitive Planning» — ИИ объясняет уровень запасов понятным языком.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Walmart</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: глобальная система ИИ-прогнозирования.</t></r></si><si><t>Автономный агент пополнения запасов</t></si><si><t>Автономный ИИ-агент, который непрерывно отслеживает остатки на складах и у клиентов и автоматически формирует заказы на пополнение. Значительно снижает ручную работу и повышает уровень сервиса.</t></si><si><t>• Частые пустые полки в магазинах 
+• Высокие административные затраты на закупки 
+• Потерянная выручка из-за отсутствия товара 
+• Дорогие срочные поставки</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: остатки в реальном времени, сроки поставки, скорость продаж, промоакции. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Мультиагентное обучение с подкреплением, оптимизированное по прибыли на SKU. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Автоматическое создание заказов на закупку. Голосовой/чат-интерфейс для контроля.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Планировщики занимаются стратегией, а не рутиной 
+• Практически безошибочные закупки 
+• Рост уровня сервиса и доверия партнёров 
+• Снижение аварийных доставок 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Уровень сервиса ↑ 15–30%, Out-of-Stock ↓ 25–45%, экономия труда 60–80% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Walmart</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: «Global Replenishment» — автономное управление более 100 000 SKU.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>BigBasket</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: 90% решений по закупкам принимают ИИ-агенты.</t></r></si><si><t>AI-агент оптимизации маршрутов и автопарка</t></si><si><t>ИИ-агент, который строит и динамически оптимизирует маршруты доставки с учётом трафика, вместимости транспорта, окон доставки и приоритетов заказов.</t></si><si><t>• Высокие транспортные расходы 
+• Пустые пробеги 
+• Задержки доставки в условиях города 
+• Высокая текучка водителей</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: GPS, трафик в реальном времени, плотность заказов, вместимость ТС. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Пространственный ИИ + комбинаторная оптимизация. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Отправка оптимизированных маршрутов на мобильные устройства водителей с динамическим перерасчётом.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Повышение удовлетворённости водителей 
+• Рост OTIF 
+• Снижение расхода топлива и CO₂ 
+• Улучшение клиентского опыта 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Транспортные расходы ↓ 12–25%, эффективность пробега ↑ 15–30%</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>UPS (ORION):</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve"> система экономит около 100 миллионов миль в год.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Coca-Cola HBC:</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve"> «Green Logistics» — значительное снижение времени доставки и расхода топлива.</t></r></si><si><t>Агент «Контрольный центр цепочки поставок»</t></si><si><t>Центральная «нервная система» цепочки поставок. Мультиагентная платформа, обеспечивающая полную видимость, раннее выявление рисков и быстрое принятие решений.</t></si><si><t>• Разрозненные данные 
+• Медленная реакция на сбои 
+• Отсутствие end-to-end видимости 
+• Высокая уязвимость к рискам</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: ERP, WMS, TMS, внешние источники + цифровой двойник. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Мультиагентный оркестратор с LLM-интерфейсом. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Выявление рисков, симуляция сценариев, предложение решений.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Полная end-to-end видимость и организационная гибкость 
+• Мгновенные insights для топ-менеджмента 
+• Переход от реактивного к проактивному управлению 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Скорость принятия решений ↑ 50–80%, затраты от сбоев ↓ 20–40% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>P&amp;G:</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve"> «Decision Cockpit» — генеральный директор может за секунды запросить данные по любому продукту.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Schneider Electric</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Self-healing supply chain на базе мультиагентного ИИ.</t></r></si><si><t>Агент управления рисками поставщиков</t></si><si><t>ИИ-агент, который мониторит работу поставщиков и внешние риски (новости, погода, геополитика) и proactively рекомендует меры.</t></si><si><t>• Ненадёжность поставщиков 
+• Отсутствие видимости рисков 
+• Зависимость от одного поставщика</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: KPI поставщиков, новости, задержки поставок. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: NLP + предиктивные ML-модели. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Оповещения и предложения альтернативных поставщиков.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Система раннего предупреждения 
+• Снижение зависимости от одного поставщика 
+• Переход закупок в проактивный режим 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Сбои в поставках ↓ 30–50% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>BMW</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: «PartChain» — ИИ для прогнозирования рисков поставщиков.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>P&amp;G</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: мониторинг новостей и погоды для предотвращения кризисов в поставках.</t></r></si><si><t>Агент оптимизации складских операций</t></si><si><t>ИИ-агент, оптимизирующий слоттинг, пути комплектации, распределение задач и контроль качества на складе.</t></si><si><t>• Низкая производительность комплектации 
+• Неэффективное размещение товаров 
+• Пробки и простои в пиковые часы</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: WMS, IoT-датчики, планировка склада. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Пространственная оптимизация + ИИ путей комплектации. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Динамические задания на мобильные устройства / AR-очки.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Снижение простоев и ошибок 
+• Быстрое обучение новых сотрудников 
+• Улучшение условий труда 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Производительность ↑ 25–45%, затраты на труд ↓ 15–30%, ошибки ↓ 30–60% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>DHL</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: «Smart Warehouse» — рост эффективности труда более чем на 25%.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Ocado</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: одна из самых продвинутых в мире ИИ-систем оптимизации складов.</t></r></si><si><t>Агент оптимизации возвратов и претензий</t></si><si><t>ИИ-агент, который автоматизирует обработку возвратов и претензий с помощью компьютерного зрения и выявления аномалий.</t></si><si><t>• Высокий процент возвратов 
+• Медленная обработка претензий 
+• Мошенничество и потери</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: история возвратов, фото (CV), POS-данные. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Компьютерное зрение + детекция аномалий. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Автоодобрение надёжных претензий и оптимизация обратной логистики.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Ускорение обработки с недель до минут 
+• Снижение мошенничества 
+• Увеличение возврата ценности 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">
+• Время обработки ↓ 40–60%, недействительные претензии ↓ 30–50% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Amazon</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: продвинутая ИИ-система обработки возвратов, экономящая миллионы долларов.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">UPS Reverse Logistics: </t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>ИИ оптимизирует обработку возвратов и планирование персонала.</t></r></si><si><t>Агент интеллекта полок и компьютерного зрения</t></si><si><t>ИИ-агент на базе компьютерного зрения, который в реальном времени мониторит полки магазинов, выявляет отсутствие товаров и нарушения планограммы, мгновенно направляя задачи сотрудникам на пополнение.</t></si><si><t>• «Призрачные» out-of-stocks: товар есть на складе магазина, но отсутствует на полке 
+• Нарушения планограммы: товары размещены не в тех местах, что приводит к потере продаж 
+• Высокие затраты на ручные аудиты: сотрудники тратят часы каждый день на проверку полок вместо обслуживания клиентов 
+• Скрытые потери: отсутствие товаров остаётся незамеченным в течение нескольких дней</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: камеры видеонаблюдения, стационарные камеры, фото с мобильных устройств. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Edge-Computing Computer Vision для мгновенного распознавания. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Автоматические уведомления в приложение сотрудников. Передача insights в дистрибуцию для автоматического пополнения.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Качество</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve"> 
+• Почти идеальное исполнение полок и визуальных стандартов 
+• Значительный рост конверсии и видимости товаров 
+• Существенное снижение ручного труда 
+• Единый брендовый опыт во всех магазинах 
+• Замкнутый цикл обратной связи с дистрибуцией 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Количество</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve"> 
+• Соответствие планограмме ↑ 30–60%, Shelf OOS ↓ 40–70% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Carrefour</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: «Smart Shelf» — ИИ обнаруживает отсутствие товаров за секунды и запускает автоматическое пополнение.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Walgreens</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: компьютерное зрение обеспечивает 100% compliance для брендовых мест на полках.</t></r></si><si><t>Агент динамического ценообразования и промоакций</t></si><si><t>Интеллектуальный агент, который анализирует спрос, цены конкурентов, уровни запасов и поведение клиентов для динамической оптимизации регулярных цен и механик промоакций, максимизируя маржу и ROI промо.</t></si><si><t>• Размывание маржи: применение « blanket»-скидок там, где они не нужны 
+• Медленная реакция на рынок: конкуренты меняют цены за часы, а команда — за дни 
+• Низкая эффективность промоакций: большие маркетинговые бюджеты при минимальном дополнительном росте продаж 
+• Ошибки ручного ценообразования: неверные ценники на полках, вызывающие недовольство клиентов</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: цены конкурентов, остатки, ценовая эластичность. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Reinforcement Learning с защитными ограничениями. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Автоматическое обновление электронных ценников (ESL) и мобильного приложения.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Максимальная прибыльность каждого SKU при сохранении конкурентоспособности 
+• Значительное повышение эффективности промоакций 
+• Гиперлокальное и динамическое ценообразование 
+• Снижение утечек маржи 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Валовая маржа ↑ 3–8%, ROI промоакций ↑ 25–50% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Tesco</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: AI рассчитывает персонализированные скидки для 20+ млн участников программы лояльности в реальном времени.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Amazon</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: «Market Pulse» — динамическое ценообразование миллионов товаров.</t></r></si><si><t>Агент оптимизации свежей продукции и скоропортящихся товаров</t></si><si><t>Специализированный ИИ-агент для категорий fresh и perishables. Прогнозирует спрос с учётом срока годности и автоматически оптимизирует заказы, распределение и уценку.</t></si><si><t>• Высокий уровень порчи и списаний: перезаказ свежей продукции приводит к большим потерям 
+• Потери от истечения срока годности: отсутствие динамической уценки 
+• Неэффективное заказывание: planners не учитывают «кривую угасания» свежести 
+• Недоверие клиентов: наличие на полках товаров с близким сроком годности</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: синхронизация с производством, сроки годности, трафик покупателей. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Прогнозирование с учётом цикла свежести. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Автоматические динамические уценки по мере приближения срока годности.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Существенное снижение отходов при сохранении максимальной свежести 
+• Повышение восприятия качества у клиентов 
+• Оптимизация всей цепочки fresh от производства до полки 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Снижение отходов на 25–50% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Lidl</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: «Waste AI» — точное прогнозирование спроса на выпечку и мясо для финальных скидок в конце дня.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Afresh</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: специализированная ИИ-платформа для управления свежестью.</t></r></si><si><t>Агент-помощник по операциям магазина</t></si><si><t>Виртуальный ИИ-помощник для менеджеров и сотрудников магазина. Анализирует трафик и продажи в реальном времени, intelligently распределяет задачи и оптимизирует графики.</t></si><si><t>• Низкая производительность персонала: сотрудники выполняют не те задачи в неподходящее время 
+• Высокие затраты на труд: перестаффинг в спокойные часы и нехватка в пиковые 
+• Плохое обслуживание в пиковые часы: длинные очереди на кассах и брошенные корзины 
+• Усталость сотрудников от постоянного «тушения пожаров» и ручных чек-листов</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: реальный трафик, скорость продаж, графики. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Система оркестрации ресурсов по ценности для бизнеса. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Назначение «следующего лучшего действия» на мобильные приложения сотрудников.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Превращение команд магазинов в высокопроизводительные и мотивированные подразделения 
+• Оптимизация труда в реальном времени 
+• Рост удовлетворённости сотрудников и снижение текучки 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Производительность персонала ↑ 20–40%, экономия на труде 15–30% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Target</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: «MyStore Agent» — автоматизация задач для 400 000 сотрудников.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>H&amp;M</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: динамическое планирование смен с учётом трафика за час до начала.</t></r></si><si><t>Агент предотвращения потерь</t></si><si><t>ИИ-агент, использующий компьютерное зрение и анализ транзакций для выявления краж, мошенничества и операционных ошибок в реальном времени.</t></si><si><t>• Высокий уровень усушки (shrinkage): кражи, мошенничество и операционные ошибки 
+• Отсутствие реальной видимости: сложно выявлять потери в реальном времени 
+• Реактивные аудиты: расследования вместо предотвращения 
+• Несоблюдение процедур: разный уровень дисциплины в магазинах</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: POS-транзакции, видео с камер, логи инвентаря, данные о действиях сотрудников. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Computer Vision + система выявления аномалий. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Реал-тайм обнаружение и оповещение руководства.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Проактивное предотвращение потерь и deterrence 
+• Повышение контроля и дисциплины в магазине 
+• Более безопасная и профессиональная среда 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>• Shrinkage ↓ 20–40%</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Walmart</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: использует компьютерное зрение и ИИ для обнаружения краж и мошенничества при сканировании товаров на кассе.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Tesco</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: применяет аналитику и ИИ для значительного снижения усушки и повышения соблюдения процедур.</t></r></si><si><t>Агент персонализированных рекомендаций и клиентского ИИ</t></si><si><t>ИИ-агент, который предоставляет персонализированные рекомендации и предложения клиентам по всем каналам (приложение, экраны в зале, касса).</t></si><si><t>• Отсутствие персонализации: одинаковые предложения для всех клиентов 
+• Низкая удержание клиентов: слабая вовлечённость и повторные покупки 
+• Неэффективные маркетинговые расходы: бюджеты расходуются на массовые нецелевые кампании 
+• Слабое понимание клиентов: ограниченные insights о поведении и предпочтениях</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: данные программы лояльности, POS-транзакции, онлайн-поведение. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Рекомендательная система + модели сегментации. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Персональные предложения через приложение, SMS и экраны в магазине.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Рост среднего чека и пожизненной ценности клиента 
+• Укрепление лояльности 
+• Значительное повышение ROI маркетинга 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Средний чек ↑ 8–20%, удержание ↑ 10–25% </t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Amazon</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: мировой лидер в ИИ-рекомендациях, которые формируют значительную долю всей выручки компании.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Carrefour</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: использует ИИ-персонализацию для оптимизации промоакций и программ лояльности.</t></r></si><si><t>Агент управления категориями</t></si><si><t>ИИ-агент, который помогает категорийным менеджерам рекомендовать оптимальный ассортимент, размещение на полках и локальные стратегии для каждого магазина.</t></si><si><t>• Неэффективные решения по ассортименту: неправильные товары в магазинах → упущенные продажи и излишки 
+• Низкая продуктивность полочного пространства 
+• Запоздалое реагирование на тренды: медленная реакция на изменения спроса 
+• Ручное планирование: решения на основе интуиции, а не данных</t></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Данные</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: POS-продажи, остатки, характеристики магазинов, паттерны спроса. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Агент</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: Модели оптимизации ассортимента + кластеризация спроса. 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Действие</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: Рекомендации по ассортименту и динамическая корректировка.</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Качество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">• Data-driven управление категориями 
+• Лучшая адаптация под локальный спрос 
+• Сильная позиция на переговорах с поставщиками 
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t xml:space="preserve">Количество 
+</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>• Продажи на м² ↑ 5–10%, оборачиваемость запасов ↑ 10–20%</t></r></si><si><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Walmart</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t xml:space="preserve">: применяет ИИ для локализации ассортимента под особенности каждого магазина.
+</t></r><r><rPr><rFont val="Arial"/><b/><color theme="1"/></rPr><t>Kroger</t></r><r><rPr><rFont val="Arial"/><color theme="1"/></rPr><t>: использует data-driven подход для оптимизации полочного пространства и ассортимента.</t></r></si></sst>

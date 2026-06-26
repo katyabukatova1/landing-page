@@ -1,22 +1,24 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { agents } from "@/content/agents";
-import { AgentCard } from "@/components/Sections";
+import { useCases } from "@/content/use-cases";
+import { UseCaseCard } from "@/components/Sections";
 import { CTABlock } from "@/components/Trust";
 
 export const metadata: Metadata = {
   title: "AI Use Cases by Industry",
   description:
-    "AI agent use cases across insurance, healthcare, finance, logistics, education, and e-commerce. Business problems, architectures, and measured outcomes.",
+    "Enterprise business problems and operational scenarios organized by industry. Each use case describes the workflow pain, affected teams, and desired outcome.",
 };
 
 const industryGroups = [
   { key: "insurance", label: "Insurance" },
   { key: "healthcare", label: "Healthcare" },
   { key: "finance", label: "Financial Services" },
+  { key: "distribution", label: "Distribution & FMCG" },
+  { key: "retail", label: "Retail" },
   { key: "logistics", label: "Logistics & Supply Chain" },
   { key: "education", label: "Education" },
-  { key: "ecommerce", label: "E-Commerce & Retail" },
+  { key: "ecommerce", label: "E-Commerce" },
+  { key: "manufacturing", label: "Manufacturing" },
 ] as const;
 
 export default function UseCasesPage() {
@@ -27,17 +29,18 @@ export default function UseCasesPage() {
           <h1 className="font-serif text-3xl font-semibold text-white md:text-4xl">
             AI Use Cases
           </h1>
-          <p className="mt-4 max-w-2xl text-slate-300">
-            AI agent implementations organized by industry and business function.
-            Each use case includes the business problem, agent architecture,
-            technology stack, and measured business impact.
+          <p className="mt-4 max-w-3xl text-slate-300">
+            Business problems and operational scenarios where AI agents deliver value.
+            Each entry describes the workflow challenge, affected teams, current process,
+            and target outcome — organized by industry. Related AI agent solutions are
+            linked from each use case detail page.
           </p>
         </div>
       </section>
 
       {industryGroups.map((group) => {
-        const groupAgents = agents.filter((a) => a.industry === group.key);
-        if (groupAgents.length === 0) return null;
+        const groupCases = useCases.filter((u) => u.industry === group.key);
+        if (groupCases.length === 0) return null;
 
         return (
           <section key={group.key} className="section-padding border-b border-slate-100">
@@ -46,19 +49,19 @@ export default function UseCasesPage() {
                 <div>
                   <h2 className="section-title">{group.label}</h2>
                   <p className="mt-2 text-sm text-slate-500">
-                    {groupAgents.length} agent use cases
+                    {groupCases.length} business scenario{groupCases.length > 1 ? "s" : ""}
                   </p>
                 </div>
-                <Link
-                  href={`/industries/${group.key}`}
-                  className="btn-outline text-sm"
+                <a
+                  href={`#${group.key}`}
+                  className="hidden text-sm text-steel sm:inline"
                 >
-                  Industry Overview →
-                </Link>
+                  ↓
+                </a>
               </div>
-              <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                {groupAgents.map((agent) => (
-                  <AgentCard key={agent.id} agent={agent} />
+              <div id={group.key} className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {groupCases.map((uc) => (
+                  <UseCaseCard key={uc.id} useCase={uc} />
                 ))}
               </div>
             </div>

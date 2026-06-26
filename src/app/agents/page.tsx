@@ -1,19 +1,29 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import Link from "next/link";
 import { agents } from "@/content/agents";
 import { AgentCard } from "@/components/Sections";
-import type { AgentFunction, Industry, MaturityLevel } from "@/lib/types";
+import { categoryLabels, getAgentCategory } from "@/lib/agent-utils";
+import type { AgentCategory, AgentFunction, Industry, MaturityLevel } from "@/lib/types";
 
 const industries: { value: Industry | "all"; label: string }[] = [
   { value: "all", label: "All Industries" },
   { value: "insurance", label: "Insurance" },
   { value: "healthcare", label: "Healthcare" },
   { value: "finance", label: "Finance" },
+  { value: "distribution", label: "Distribution" },
+  { value: "retail", label: "Retail" },
   { value: "logistics", label: "Logistics" },
   { value: "education", label: "Education" },
   { value: "ecommerce", label: "E-Commerce" },
+];
+
+const categories: { value: AgentCategory | "all"; label: string }[] = [
+  { value: "all", label: "All Categories" },
+  ...Object.entries(categoryLabels).map(([value, label]) => ({
+    value: value as AgentCategory,
+    label,
+  })),
 ];
 
 const functions: { value: AgentFunction | "all"; label: string }[] = [
@@ -33,17 +43,19 @@ const maturities: { value: MaturityLevel | "all"; label: string }[] = [
 
 export default function AgentsLibraryPage() {
   const [industry, setIndustry] = useState<Industry | "all">("all");
+  const [category, setCategory] = useState<AgentCategory | "all">("all");
   const [func, setFunc] = useState<AgentFunction | "all">("all");
   const [maturity, setMaturity] = useState<MaturityLevel | "all">("all");
 
   const filtered = useMemo(() => {
     return agents.filter((a) => {
       if (industry !== "all" && a.industry !== industry) return false;
+      if (category !== "all" && getAgentCategory(a) !== category) return false;
       if (func !== "all" && a.function !== func) return false;
       if (maturity !== "all" && a.maturity !== maturity) return false;
       return true;
     });
-  }, [industry, func, maturity]);
+  }, [industry, category, func, maturity]);
 
   return (
     <>
@@ -52,9 +64,11 @@ export default function AgentsLibraryPage() {
           <h1 className="font-serif text-3xl font-semibold text-white md:text-4xl">
             AI Agents Library
           </h1>
-          <p className="mt-4 max-w-2xl text-slate-300">
-            Catalog of production-ready AI agent architectures. Filter by
-            industry, business function, and automation maturity level.
+          <p className="mt-4 max-w-3xl text-slate-300">
+            Catalog of AI agent architectures for enterprise workflows. Each entry
+            includes business context, data sources, technology stack, process flow,
+            decision points, system integrations, and human review stages. Filter by
+            industry, capability category, business function, or automation maturity.
           </p>
         </div>
       </section>
@@ -74,6 +88,24 @@ export default function AgentsLibraryPage() {
                 {industries.map((i) => (
                   <option key={i.value} value={i.value}>
                     {i.label}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div>
+              <label className="text-xs font-medium uppercase tracking-wider text-slate-500">
+                Category
+              </label>
+              <select
+                value={category}
+                onChange={(e) =>
+                  setCategory(e.target.value as AgentCategory | "all")
+                }
+                className="mt-1 block rounded border border-slate-300 px-3 py-2 text-sm"
+              >
+                {categories.map((c) => (
+                  <option key={c.value} value={c.value}>
+                    {c.label}
                   </option>
                 ))}
               </select>
@@ -128,8 +160,10 @@ export default function AgentsLibraryPage() {
             <p className="mt-10 text-center text-slate-500">
               No agents match your filters.{" "}
               <button
+                type="button"
                 onClick={() => {
                   setIndustry("all");
+                  setCategory("all");
                   setFunc("all");
                   setMaturity("all");
                 }}

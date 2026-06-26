@@ -1,6 +1,7 @@
 import type { Agent } from "@/lib/types";
+import { distributionRetailAgents } from "./agents-distribution-retail";
 
-export const agents: Agent[] = [
+const coreAgents: Agent[] = [
   // ─── INSURANCE ───
   {
     id: "ins-claims",
@@ -1378,6 +1379,8 @@ export const agents: Agent[] = [
     examples: ["Algolia", "Coveo", "Bloomreach"],
   },
 ];
+
+export const agents: Agent[] = [...coreAgents, ...distributionRetailAgents];
 
 export function getAgentBySlug(slug: string): Agent | undefined {
   return agents.find((a) => a.slug === slug);
